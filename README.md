@@ -1,0 +1,2 @@
+# servidor-mc
+server mine
